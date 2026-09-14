@@ -50,6 +50,7 @@
 ## AI-Powered Tools
 - [AI Contract Review](https://affix-ignore-alive.ngrok-free.dev) - AI-powered contract analysis (Chinese)
 - [Solidity Audit MCP Server](https://github.com/Grems247-ZR/solidity-vuln-scanner) - Claude Code MCP server for Solidity auditing
+- [HostDeFi](https://hostdefi.com/scan) - Free A+–F token-safety scanner across Solana and 8 EVM chains (mint/freeze authority, liquidity depth, holder concentration). Keyless REST API.
 
 ## Contributing
 PRs welcome! Add useful Web3 security tools and resources.
