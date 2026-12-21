@@ -43,6 +43,8 @@
 | Nomad Bridge | $190M | Message verification | 2022-08 |
 | Mango Markets | $116M | Oracle manipulation | 2022-10 |
 
+> Looking for the full catalog? [DeFi Incident Tracker](https://defisafetytools.com/incidents/) is an open, machine-readable dataset of DeFi incidents — per-incident source links, loss figures, JSON/CSV, weekly updates ([GitHub](https://github.com/shmk586/defi-incident-tracker)).
+
 ## Audit Checklists
 - [Smart Contract Audit Checklist](https://github.com/Grems247-ZR/solidity-vuln-scanner/blob/main/docs/audit-checklist.md) - 200-point professional checklist
 - [EEA EthTrust](https://entethalliance.org/specs/ethtrust-sl/) - Security levels specification
